@@ -1,0 +1,13 @@
+{
+  "name": "assignment-visual-tests",
+  "version": "1.0.0",
+  "description": "Visual testing scenario scripts",
+  "main": "run-all.js",
+  "scripts": {
+    "test": "node run-all.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  }
+}
